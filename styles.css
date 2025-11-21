@@ -1,0 +1,32 @@
+/* Global reset */
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+}
+
+/* Body styling */
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.6;
+  color: #222;
+  background: #ffe9f0;
+  max-width: 72ch;
+  margin: 0 auto;
+  padding: 1rem;
+}
+
+/* Responsive layout */
+@media (min-width: 700px) {
+  body {
+    padding: 2rem;
+  }
+  
+  form {
+    max-width: 600px;
+  }
+}
+
